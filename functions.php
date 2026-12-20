@@ -26,3 +26,4 @@ fn($total, $course) => $total + (int) $course["category"]["Length"],
 0
 );
 }
+$person =["$name=b]
